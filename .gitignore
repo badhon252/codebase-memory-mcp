@@ -94,4 +94,8 @@ soak-results-query-leak/
 # Nix build symlinks (nix build → ./result, ./result-1, …)
 /result
 /result-*
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
